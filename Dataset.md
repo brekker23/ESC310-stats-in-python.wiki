@@ -9,7 +9,7 @@ list|tuple|set|Dataset args:
 
 Currently, only one set of data is accepted by the constructor, but support for more sets of data being a part of the Dataset concurrently is being worked on
 
-## Features
+# Features
 
 ### Current Functionality Note
 the idea of using a Dataset object at all is fairly recent to the project, and so it has 
